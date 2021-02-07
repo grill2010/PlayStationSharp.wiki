@@ -2,6 +2,7 @@
 
 > **Note:**
 > - In order to be able to run this program you must have installed [.NET framework 4.7.2](https://dotnet.microsoft.com/download/dotnet-framework/net472) on your PC
+> - You can download the program [from here](https://github.com/grill2010/PlayStationSharp/releases/download/1.0.0/Release_1.0.0.zip). Just extract it and execute the **_PlayStationSharp.TestApp.exe_**
 
 In order to be able to query the Account-ID you must perform a PSN login. If you start the program for the first time the window should look like this
 
